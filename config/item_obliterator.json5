@@ -1,0 +1,20 @@
+{
+  // SKOUTLAND CREATE - bloqueos por fases. Regex: empieza por !
+  "configVersion": 2,
+  "blacklisted_items": [],
+  "blacklisted_nbt": [],
+  "only_disable_interactions": [],
+  "only_disable_attacks": [],
+  // DIA 0-49: Create y todos sus addons sin recetas. El dia 50 vacia esta lista.
+  "only_disable_recipes": [
+    "!create.*:.*",
+    "!copycats:.*",
+    "!dndesires:.*",
+    "!escalated:.*",
+    "!sliceanddice:.*",
+    "!trading_floor:.*",
+    "!alloyed:.*",
+    "!mechanicals:.*"
+  ],
+  "use_hashmap_optimizations": false
+}

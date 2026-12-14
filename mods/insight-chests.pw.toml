@@ -1,0 +1,13 @@
+name = "InSight Chests"
+filename = "insight-chests-neoforge-1.21.1-1.0.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/olojnJoD/versions/vtm7iBZC/insight-chests-neoforge-1.21.1-1.0.5.jar"
+hash-format = "sha512"
+hash = "65f07e14475a43270674af501b263409ac26b42d79ded7e525abee57f22389422f9c55967e1871f2ee3118149bcc325b244826a985456faba254a6e7dfb8cdcd"
+
+[update]
+[update.modrinth]
+mod-id = "olojnJoD"
+version = "vtm7iBZC"

@@ -1,0 +1,89 @@
+{
+  "DisplayName": "Gear Crate",
+  "PriceSpurs": 512,
+  "Rarities": {
+    "common": {
+      "Weight": 7000,
+      "Color": "#A7A7A7",
+      "Whitelist": [
+        "minecraft:diamond_sword",
+        "minecraft:netherite_sword",
+        "minecraft:diamond_shovel"
+      ],
+      "EnchantmentBlacklist": [
+        "minecraft:infinity"
+      ],
+      "NumEnchants": 3,
+      "MaxLevel": 2.5,
+      "LevelCap": 2,
+      "NamingStyle": "peasant_comedy"
+    },
+    "uncommon": {
+      "Weight": 2200,
+      "Color": "#56BF68",
+      "Whitelist": [
+        "minecraft:diamond_pickaxe",
+        "minecraft:diamond_axe",
+        "minecraft:diamond_sword"
+      ],
+      "EnchantmentBlacklist": [],
+      "NumEnchants": 4,
+      "MaxLevel": 1.5,
+      "LevelCap": 4,
+      "NamingStyle": "comic_adventurer"
+    },
+    "rare": {
+      "Weight": 700,
+      "Color": "#459BEB",
+      "Whitelist": [
+        "minecraft:netherite_pickaxe",
+        "minecraft:netherite_axe",
+        "minecraft:netherite_sword"
+      ],
+      "EnchantmentBlacklist": [],
+      "NumEnchants": 5,
+      "MaxLevel": 2.0,
+      "LevelCap": 6,
+      "NamingStyle": "heroic"
+    },
+    "epic": {
+      "Weight": 90,
+      "Color": "#B979ED",
+      "Whitelist": [
+        "minecraft:netherite_sword",
+        "minecraft:netherite_pickaxe"
+      ],
+      "EnchantmentBlacklist": [],
+      "NumEnchants": 6,
+      "MaxLevel": 3.0,
+      "LevelCap": 7,
+      "NamingStyle": "champion"
+    },
+    "legendary": {
+      "Weight": 9,
+      "Color": "#F6B945",
+      "Whitelist": [
+        "minecraft:netherite_sword",
+        "minecraft:netherite_pickaxe"
+      ],
+      "EnchantmentBlacklist": [],
+      "NumEnchants": 8,
+      "MaxLevel": 4.0,
+      "LevelCap": 8,
+      "NamingStyle": "legendary"
+    },
+    "mythic": {
+      "Weight": 1,
+      "Color": "#EC6E87",
+      "Whitelist": [
+        "minecraft:netherite_sword"
+      ],
+      "EnchantmentBlacklist": [],
+      "NumEnchants": 10,
+      "MaxLevel": 5.0,
+      "LevelCap": 10,
+      "NamingStyle": "divine"
+    }
+  },
+  "AutoVend": true
+}

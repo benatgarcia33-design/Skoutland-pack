@@ -1,0 +1,13 @@
+name = "Hands-On Let's Do"
+filename = "handson_letsdo-neoforge-1.21.1-1.3.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NQ7Q28qp/versions/kxziQLvb/handson_letsdo-neoforge-1.21.1-1.3.3.jar"
+hash-format = "sha512"
+hash = "aeb1275fed9807ff8247f9d793dae4cf2e30a1e5a350ce1f792d665ec6277f165892c7d8f51e4f7922ba69da8307649d51561cdde331706f02402221edf56d50"
+
+[update]
+[update.modrinth]
+mod-id = "NQ7Q28qp"
+version = "kxziQLvb"

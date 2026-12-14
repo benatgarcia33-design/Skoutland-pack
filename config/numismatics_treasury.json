@@ -1,0 +1,27 @@
+{
+  "modules": {
+    "payCommand": true,
+    "bankTeller": true,
+    "portableTransferTerminal": true,
+    "serverShop": true,
+    "playerShop": true,
+    "auctionHouse": true
+  },
+  "pay": {
+    "minimum": 1,
+    "maximum": 2000000000
+  },
+  "auctionHouse": {
+    "commissionPercent": 5.0,
+    "maximumListingsPerPlayer": 20,
+    "minimumPrice": 1,
+    "maximumPrice": 2000000000,
+    "allowedDurationsHours": [
+      1,
+      6,
+      12,
+      24,
+      48
+    ]
+  }
+}

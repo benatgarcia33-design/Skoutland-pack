@@ -1,0 +1,127 @@
+{
+  "CapsuleName": "Mystery Gacha Capsule",
+  "Rarities": {
+    "common": {
+      "Weight": 7000,
+      "Color": "#B4BEC7",
+      "Rewards": [
+        {
+          "Item": "minecraft:iron_ingot",
+          "MinCount": 4,
+          "MaxCount": 12,
+          "Weight": 5
+        },
+        {
+          "Item": "minecraft:gold_ingot",
+          "MinCount": 2,
+          "MaxCount": 6,
+          "Weight": 3
+        },
+        {
+          "Item": "minecraft:redstone",
+          "MinCount": 8,
+          "MaxCount": 20,
+          "Weight": 3
+        }
+      ]
+    },
+    "uncommon": {
+      "Weight": 2200,
+      "Color": "#5ACE88",
+      "Rewards": [
+        {
+          "Item": "minecraft:emerald",
+          "MinCount": 2,
+          "MaxCount": 5,
+          "Weight": 5
+        },
+        {
+          "Item": "minecraft:lapis_lazuli",
+          "MinCount": 10,
+          "MaxCount": 24,
+          "Weight": 4
+        },
+        {
+          "Item": "minecraft:diamond",
+          "MinCount": 1,
+          "MaxCount": 2,
+          "Weight": 2
+        }
+      ]
+    },
+    "rare": {
+      "Weight": 700,
+      "Color": "#5F9DFC",
+      "Rewards": [
+        {
+          "Item": "minecraft:diamond",
+          "MinCount": 2,
+          "MaxCount": 5,
+          "Weight": 5
+        },
+        {
+          "Item": "minecraft:ender_pearl",
+          "MinCount": 2,
+          "MaxCount": 5,
+          "Weight": 4
+        }
+      ]
+    },
+    "epic": {
+      "Weight": 90,
+      "Color": "#B26BF1",
+      "Rewards": [
+        {
+          "Item": "minecraft:netherite_scrap",
+          "MinCount": 1,
+          "MaxCount": 2,
+          "Weight": 5
+        },
+        {
+          "Item": "minecraft:enchanted_golden_apple",
+          "MinCount": 1,
+          "MaxCount": 1,
+          "Weight": 1
+        }
+      ]
+    },
+    "legendary": {
+      "Weight": 9,
+      "Color": "#FFC350",
+      "Rewards": [
+        {
+          "Item": "minecraft:netherite_ingot",
+          "MinCount": 1,
+          "MaxCount": 1,
+          "Weight": 5
+        },
+        {
+          "Item": "minecraft:elytra",
+          "MinCount": 1,
+          "MaxCount": 1,
+          "Weight": 1
+        }
+      ]
+    },
+    "mythic": {
+      "Weight": 1,
+      "Color": "#FF598C",
+      "Rewards": [
+        {
+          "Item": "minecraft:dragon_egg",
+          "MinCount": 1,
+          "MaxCount": 1,
+          "Weight": 1
+        },
+        {
+          "Item": "minecraft:netherite_scrap",
+          "MinCount": 5,
+          "MaxCount": 10,
+          "Weight": 1
+        }
+      ]
+    }
+  },
+  "BankPriceSpurs": 8,
+  "HandPriceSpurs": 8
+}

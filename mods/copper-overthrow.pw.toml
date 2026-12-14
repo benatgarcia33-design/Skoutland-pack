@@ -1,0 +1,13 @@
+name = "Copper Overthrow"
+filename = "copperoverthrow-1.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YmjYxO56/versions/K3RDSMRE/copperoverthrow-1.1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "dd0209daadff004593e61dee744a30dce18724ed3e6d62f1bc2d245b43b089af4f6cd8304efb890b6f565a411ff6bfcb6c869bfb6a80c5e12b7b6dd30969028d"
+
+[update]
+[update.modrinth]
+mod-id = "YmjYxO56"
+version = "K3RDSMRE"
