@@ -806,11 +806,11 @@ hash = "41223f93929564345186eacdf93e8ec9463c0aa6246aef90807fde4b94fa8a81"
 
 [[files]]
 file = "config/numismaticgacha/gacha/standard.json"
-hash = "7b2b2552a931e8962ec1e423e3aaf4aa78c3dc19b9fdf4bdab8293a2767ae00d"
+hash = "adba6b6484c6c274931860595660fc18566ca18f1faf3946ff9598bec1f71c99"
 
 [[files]]
 file = "config/numismaticgacha/lootboxes/standard.json"
-hash = "869988f3adba428378219e5e50a769e201312b265d483f62a61f093f79c9d996"
+hash = "5742db9f791bcc96675e01cd66d8405a0062d9fa8af2f18a2d46e9be53abeb7e"
 
 [[files]]
 file = "config/numismaticgacha/naming/artifacts.json"

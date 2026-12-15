@@ -1,5 +1,7 @@
 {
-  "CapsuleName": "Mystery Gacha Capsule",
+  "CapsuleName": "Capsula SKOUTLAND",
+  "BankPriceSpurs": 64,
+  "HandPriceSpurs": 64,
   "Rarities": {
     "common": {
       "Weight": 7000,
@@ -7,21 +9,33 @@
       "Rewards": [
         {
           "Item": "minecraft:iron_ingot",
-          "MinCount": 4,
-          "MaxCount": 12,
+          "MinCount": 12,
+          "MaxCount": 24,
           "Weight": 5
         },
         {
-          "Item": "minecraft:gold_ingot",
-          "MinCount": 2,
-          "MaxCount": 6,
+          "Item": "minecraft:copper_ingot",
+          "MinCount": 24,
+          "MaxCount": 48,
+          "Weight": 4
+        },
+        {
+          "Item": "minecraft:coal",
+          "MinCount": 16,
+          "MaxCount": 32,
+          "Weight": 4
+        },
+        {
+          "Item": "minecraft:bread",
+          "MinCount": 8,
+          "MaxCount": 16,
           "Weight": 3
         },
         {
-          "Item": "minecraft:redstone",
-          "MinCount": 8,
-          "MaxCount": 20,
-          "Weight": 3
+          "Item": "minecraft:torch",
+          "MinCount": 16,
+          "MaxCount": 32,
+          "Weight": 2
         }
       ]
     },
@@ -30,21 +44,33 @@
       "Color": "#5ACE88",
       "Rewards": [
         {
-          "Item": "minecraft:emerald",
-          "MinCount": 2,
-          "MaxCount": 5,
+          "Item": "minecraft:gold_ingot",
+          "MinCount": 6,
+          "MaxCount": 12,
           "Weight": 5
         },
         {
-          "Item": "minecraft:lapis_lazuli",
-          "MinCount": 10,
-          "MaxCount": 24,
+          "Item": "minecraft:golden_carrot",
+          "MinCount": 8,
+          "MaxCount": 16,
           "Weight": 4
         },
         {
-          "Item": "minecraft:diamond",
+          "Item": "minecraft:name_tag",
           "MinCount": 1,
-          "MaxCount": 2,
+          "MaxCount": 1,
+          "Weight": 2
+        },
+        {
+          "Item": "minecraft:saddle",
+          "MinCount": 1,
+          "MaxCount": 1,
+          "Weight": 2
+        },
+        {
+          "Item": "minecraft:lead",
+          "MinCount": 2,
+          "MaxCount": 4,
           "Weight": 2
         }
       ]
@@ -54,16 +80,22 @@
       "Color": "#5F9DFC",
       "Rewards": [
         {
-          "Item": "minecraft:diamond",
+          "Item": "minecraft:golden_apple",
           "MinCount": 2,
-          "MaxCount": 5,
+          "MaxCount": 4,
           "Weight": 5
         },
         {
           "Item": "minecraft:ender_pearl",
-          "MinCount": 2,
-          "MaxCount": 5,
+          "MinCount": 4,
+          "MaxCount": 8,
           "Weight": 4
+        },
+        {
+          "Item": "minecraft:experience_bottle",
+          "MinCount": 8,
+          "MaxCount": 16,
+          "Weight": 3
         }
       ]
     },
@@ -72,16 +104,16 @@
       "Color": "#B26BF1",
       "Rewards": [
         {
-          "Item": "minecraft:netherite_scrap",
+          "Item": "minecraft:totem_of_undying",
           "MinCount": 1,
-          "MaxCount": 2,
-          "Weight": 5
+          "MaxCount": 1,
+          "Weight": 3
         },
         {
           "Item": "minecraft:enchanted_golden_apple",
           "MinCount": 1,
           "MaxCount": 1,
-          "Weight": 1
+          "Weight": 2
         }
       ]
     },
@@ -90,15 +122,15 @@
       "Color": "#FFC350",
       "Rewards": [
         {
-          "Item": "minecraft:netherite_ingot",
-          "MinCount": 1,
-          "MaxCount": 1,
-          "Weight": 5
+          "Item": "minecraft:enchanted_golden_apple",
+          "MinCount": 2,
+          "MaxCount": 3,
+          "Weight": 1
         },
         {
-          "Item": "minecraft:elytra",
-          "MinCount": 1,
-          "MaxCount": 1,
+          "Item": "minecraft:totem_of_undying",
+          "MinCount": 2,
+          "MaxCount": 2,
           "Weight": 1
         }
       ]
@@ -108,20 +140,12 @@
       "Color": "#FF598C",
       "Rewards": [
         {
-          "Item": "minecraft:dragon_egg",
+          "Item": "minecraft:diamond_block",
           "MinCount": 1,
           "MaxCount": 1,
-          "Weight": 1
-        },
-        {
-          "Item": "minecraft:netherite_scrap",
-          "MinCount": 5,
-          "MaxCount": 10,
           "Weight": 1
         }
       ]
     }
-  },
-  "BankPriceSpurs": 8,
-  "HandPriceSpurs": 8
+  }
 }

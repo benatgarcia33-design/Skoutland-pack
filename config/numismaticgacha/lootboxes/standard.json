@@ -1,13 +1,12 @@
 {
   "DisplayName": "Gear Crate",
-  "PriceSpurs": 512,
+  "PriceSpurs": 256,
   "Rarities": {
     "common": {
       "Weight": 7000,
       "Color": "#A7A7A7",
       "Whitelist": [
         "minecraft:diamond_sword",
-        "minecraft:netherite_sword",
         "minecraft:diamond_shovel"
       ],
       "EnchantmentBlacklist": [
@@ -36,9 +35,9 @@
       "Weight": 700,
       "Color": "#459BEB",
       "Whitelist": [
-        "minecraft:netherite_pickaxe",
-        "minecraft:netherite_axe",
-        "minecraft:netherite_sword"
+        "minecraft:diamond_pickaxe",
+        "minecraft:diamond_axe",
+        "minecraft:diamond_sword"
       ],
       "EnchantmentBlacklist": [],
       "NumEnchants": 5,
@@ -50,8 +49,8 @@
       "Weight": 90,
       "Color": "#B979ED",
       "Whitelist": [
-        "minecraft:netherite_sword",
-        "minecraft:netherite_pickaxe"
+        "minecraft:diamond_sword",
+        "minecraft:diamond_pickaxe"
       ],
       "EnchantmentBlacklist": [],
       "NumEnchants": 6,
@@ -63,8 +62,8 @@
       "Weight": 9,
       "Color": "#F6B945",
       "Whitelist": [
-        "minecraft:netherite_sword",
-        "minecraft:netherite_pickaxe"
+        "minecraft:diamond_sword",
+        "minecraft:diamond_pickaxe"
       ],
       "EnchantmentBlacklist": [],
       "NumEnchants": 8,
@@ -76,7 +75,7 @@
       "Weight": 1,
       "Color": "#EC6E87",
       "Whitelist": [
-        "minecraft:netherite_sword"
+        "minecraft:diamond_sword"
       ],
       "EnchantmentBlacklist": [],
       "NumEnchants": 10,
