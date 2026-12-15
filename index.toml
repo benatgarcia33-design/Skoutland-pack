@@ -698,7 +698,7 @@ hash = "eeceb0f303928e5cdafed1a9f1ef2b07df8716ebb649ee6738158c5ded47be04"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "2a13f3cdb5a5297134cb3776bf6fc9da9723f294736d9dba5a30064f4fa0d952"
+hash = "8445d5d585e6bdaaa89d5310231c2d2a0e2515b4ac81cc6ac44cdab6dbd76a76"
 
 [[files]]
 file = "config/iteminteractions-client.toml"
@@ -1596,6 +1596,11 @@ hash = "184c6768f11e0c33c22c104397ad559c5b9337c709d1d05c8e9c93891dcddaee"
 metafile = true
 
 [[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "bdcfa57ba09e585e63d157f228d8ef9f2ea7567b5063a4c4e3aeb10caf3d5a08"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
@@ -1800,6 +1805,11 @@ file = "mods/ogcore-neoforge-1.21.1-1.4.0.jar"
 hash = "8e2dbbec54aae29b5b9f9cc9a09e86a3fbf79c90f9dd8302694b119cc51aa852"
 
 [[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "c6c6c5190ef3caf2cbc80934a2ad58d7e30294d07ce0b23aa9855d716ab59c57"
+metafile = true
+
+[[files]]
 file = "mods/particle-effects.pw.toml"
 hash = "f0f705a89c898c2ce838675a33997c6c61fd69c152437518161266bb01e4b2c5"
 metafile = true
@@ -1822,6 +1832,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "22dde7441f5bd5d2b4699d00f0efed79f75664dade5a66a36f181a0a823c751c"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "67a0e8e853e328beb88ad795fd55ad757b26e371f8e2274890c70dfec74c4181"
 metafile = true
 
 [[files]]
@@ -1965,6 +1980,16 @@ metafile = true
 [[files]]
 file = "mods/structureessentials-1.21.1-5.0.jar"
 hash = "7ecb6c9d04e20a6803ba6e51dd226eaa289ba2c2c095248f3645222a8bfc1c8d"
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "1c767afec23f637a05961b20f3a6b611945d652507bde4e5770eaa330406c2a5"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "000e616025603d5ababd1e536f84f7e91f9939d7411aff6d6892009861287f59"
+metafile = true
 
 [[files]]
 file = "mods/tempad.pw.toml"

@@ -39,7 +39,7 @@
     // SEMANA 16: shulkers y faros
     "!.*:.*shulker.*",
     "minecraft:beacon",
-    // SEMANA 20: Aeronautics
+    // SEMANA 18: Aeronautics
     "!aeronautics:.*",
     "!simulated:.*",
     "!offroad:.*"
