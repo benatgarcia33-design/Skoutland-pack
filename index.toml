@@ -1444,6 +1444,11 @@ hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
 metafile = true
 
 [[files]]
+file = "mods/customnpcs-unofficial.pw.toml"
+hash = "f35ef03a8cd8c8cf1ab759f43a2b778d0e81458bf89cf72b1dde919a7f01a50f"
+metafile = true
+
+[[files]]
 file = "mods/defaultoptions-neoforge-1.21.1-21.1.6.jar"
 hash = "eb842e7a38fff780865634853e09a3742f8bde718357ba50a4ef691f63cc10c9"
 
@@ -2014,18 +2019,28 @@ hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-maps-x-waystones.pw.toml"
-hash = "bf54d2b807e458a4f2d3ac6ac7f5d7008d63dc033e098f56b75104908ff0cd78"
+file = "mods/xaero-head-tracker.pw.toml"
+hash = "4b65c3a4d6e86b10dea83ce3ee784e017b38ed117e5859c8601ce6102cce1087"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-map-server-utils.pw.toml"
+hash = "75b3010e19f9a02570ef3d9a2c8b013c573631402bb0c03f82856e34edcbaf49"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-maps-multiplayer-plus.pw.toml"
+hash = "bc348e22c8b4cbbb8941fa3e31b5b4de79411dcf48913aead73d76382d3df869"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "d609fad21021c5578750019bbe247515af55b0d1284ef838e42ef4ad0d5fbff4"
+hash = "12be6c667b9239ae537b09dfcd29cf7a1a78b66ac4af3730f33b8a129dbb9e36"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "ac287f392613eddfa285620dcecb3fea25ee6232a201009cde5c5511b6a39fb9"
+hash = "ea8b133c02c0aed6d86f71278c48ab62ef91903343a1f2dc3297d5a4f54d1a44"
 metafile = true
 
 [[files]]

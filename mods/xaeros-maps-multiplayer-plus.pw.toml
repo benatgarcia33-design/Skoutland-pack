@@ -1,0 +1,13 @@
+name = "Xaero's Maps: Multiplayer+"
+filename = "xmmp-1.2.4+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/stTaMuWa/versions/SvKcLwTB/xmmp-1.2.4%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "75022b0fba1ae947479079b88cd2619e016fa50a"
+
+[update]
+[update.modrinth]
+mod-id = "stTaMuWa"
+version = "SvKcLwTB"

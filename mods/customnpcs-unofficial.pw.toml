@@ -1,0 +1,13 @@
+name = "CustomNPCs-Unofficial"
+filename = "CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vFAmwl6B/versions/5gdSEvLv/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar"
+hash-format = "sha1"
+hash = "b378ef1f21561c3e71b345340c3b085e755f35a7"
+
+[update]
+[update.modrinth]
+mod-id = "vFAmwl6B"
+version = "5gdSEvLv"
