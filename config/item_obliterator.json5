@@ -5,8 +5,25 @@
   "blacklisted_nbt": [],
   "only_disable_interactions": [],
   "only_disable_attacks": [],
-  // Dia 50: borrar las lineas de Create y addons. Dia 90: borrar aeronautics, simulated y offroad.
+  // Cada linea indica la SEMANA en la que se borra. Se encuentra en cofres, pero no se craftea.
   "only_disable_recipes": [
+    // SEMANA 2: Waystones y mejoras basicas de mochila/almacenamiento
+    "!waystones:.*",
+    "!sophisticated(backpacks|storage):(?!advanced_).*upgrade.*",
+    // SEMANA 4: herramientas de diamante, mesa de encantar, mochilas/cofres de diamante
+    "!minecraft:diamond_(pickaxe|axe|shovel|hoe)",
+    "minecraft:enchanting_table",
+    "!sophisticated(backpacks|storage):.*diamond.*",
+    // SEMANA 5 (NETHER): armas y armadura de diamante, pociones
+    "!minecraft:diamond_(sword|helmet|chestplate|leggings|boots)",
+    "minecraft:brewing_stand",
+    // SEMANA 6: Explorer's Compass
+    "!explorerscompass:.*",
+    // SEMANA 8: yunque, Tom's Storage, mejoras avanzadas de mochila
+    "minecraft:anvil",
+    "!toms_storage:.*",
+    "!sophisticated(backpacks|storage):advanced_.*",
+    // SEMANA 10 (CREATE): Create y addons
     "!create.*:.*",
     "!copycats:.*",
     "!dndesires:.*",
@@ -15,6 +32,14 @@
     "!trading_floor:.*",
     "!alloyed:.*",
     "!mechanicals:.*",
+    // SEMANA 15 (END): netherite y Tempad
+    "!minecraft:netherite_.*",
+    "!sophisticated(backpacks|storage):.*netherite.*",
+    "!tempad:.*",
+    // SEMANA 16: shulkers y faros
+    "!.*:.*shulker.*",
+    "minecraft:beacon",
+    // SEMANA 20: Aeronautics
     "!aeronautics:.*",
     "!simulated:.*",
     "!offroad:.*"

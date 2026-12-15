@@ -698,7 +698,7 @@ hash = "eeceb0f303928e5cdafed1a9f1ef2b07df8716ebb649ee6738158c5ded47be04"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "920fac799ea9173a37bbe09f40606ef6cc62ed25bbe46afd1dd927a0f50511d3"
+hash = "2a13f3cdb5a5297134cb3776bf6fc9da9723f294736d9dba5a30064f4fa0d952"
 
 [[files]]
 file = "config/iteminteractions-client.toml"

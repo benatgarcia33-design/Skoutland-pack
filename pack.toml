@@ -1,12 +1,12 @@
 name = "SKOUTLAND CREATE"
 author = "Beñat"
-version = "dia-0"
+version = "semana-0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "633a1e4c65ab7e947bfd998393d0f37ed1052b3f161d6080f8c76f098266fec2"
+hash = "a43994a2059c2589f1b1cd1fd533084ed502171314d5a1d157fc6c01ed263424"
 
 [versions]
 minecraft = "1.21.1"
