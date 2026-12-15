@@ -1572,6 +1572,11 @@ hash = "ba78231dfcbe61e2df15ff861fad0bc6c6594ba1425280ae0de86a044407d07e"
 metafile = true
 
 [[files]]
+file = "mods/forgematica.pw.toml"
+hash = "24c4a1b6574271181dee4c36fca49fab0cba30e8f5ec6851cb2dc05453bde0b4"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
@@ -1700,8 +1705,18 @@ file = "mods/limitedchunks-1.21-4.1.jar"
 hash = "a87536775ca7cc35a4ff717539b48e4a13182879c18d5d0394f5e9d8929be2ad"
 
 [[files]]
+file = "mods/litematicatool.pw.toml"
+hash = "129f4458756ca6c20c2fa1e5133a04b3adfc82f5e15b7e36fc50250305fc68eb"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+metafile = true
+
+[[files]]
+file = "mods/mafglib.pw.toml"
+hash = "2726c6991c3cc6ee3644725fd98759b6d8b2cfd96d0fcb7ad8e266924f741f52"
 metafile = true
 
 [[files]]

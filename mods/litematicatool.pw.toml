@@ -1,0 +1,13 @@
+name = "Litematica Tool"
+filename = "LitematicaTool-neoforge-1.21.1-2.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n6d6agCA/versions/jYNV4lOx/LitematicaTool-neoforge-1.21.1-2.1.2.jar"
+hash-format = "sha512"
+hash = "4a8a71d553ea0cbb21e0a311f78e59770946b2931b8d859624eeaa5b4b13d729637a7ae545bea52500b53d400125b5aaf74d89d547d3ab93aad456f458433d07"
+
+[update]
+[update.modrinth]
+mod-id = "n6d6agCA"
+version = "jYNV4lOx"
