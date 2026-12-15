@@ -12,7 +12,7 @@
     "maximum": 2000000000
   },
   "auctionHouse": {
-    "commissionPercent": 5.0,
+    "commissionPercent": 10.0,
     "maximumListingsPerPlayer": 20,
     "minimumPrice": 1,
     "maximumPrice": 2000000000,

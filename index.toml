@@ -830,7 +830,7 @@ hash = "0066e12634bdec56ed5c794f1cce2e9d5d315ed6dc8dd76ee9ce48fecb5854bd"
 
 [[files]]
 file = "config/numismatics_treasury.json"
-hash = "ad570cc37bccd921d8cb5abfbf60ca46a2e45258939ace2737e7a548f9178dd6"
+hash = "a5967240124e1ec3dbf5898cf2c5e318d1c700144cd3cf6026210e1189f433a6"
 
 [[files]]
 file = "config/numismaticsutils-client.toml"
