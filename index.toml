@@ -2144,3 +2144,8 @@ hash = "520c79fc91e779558f5f5c39d7d614e7d294262ced7fbefa877fc9d03d97d844"
 [[files]]
 file = "resourcepacks/qrafty's-capitalized-font-1-3.zip"
 hash = "007f9588bd29ac5e0228a1e78f939178c2cfda804c7cf2cd40f3ad3accf2ee42"
+
+[[files]]
+file = "servers.dat"
+hash = "cae02a3aa0742826c8e95f5a6f5afa82c691a58554fd1bfbddae9e99ec5815c0"
+preserve = true
