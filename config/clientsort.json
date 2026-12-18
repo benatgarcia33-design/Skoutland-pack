@@ -33,7 +33,7 @@
     "soundVolume": 0.2,
     "allowSoundOverlap": true,
     "isolateKeybinds": true,
-    "showButtons": true,
+    "showButtons": false,
     "showButtonTooltips": false,
     "anchorButtonsLeft": false,
     "justifyButtonsTopLeft": true,

@@ -290,7 +290,7 @@ hash = "0fbb153c5f8dcba35bc67ee09a93d86949c141ae7a50540bb442660bdc3992aa"
 
 [[files]]
 file = "config/clientsort.json"
-hash = "dcf9bae13eb4ef780071604270dc66d2b54d86fee6ce4ef27c26559ade5320fb"
+hash = "8d2804a42805db99e62e76abdef167ce098c4cf5f50b77cc2e208261fd648b8a"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -1805,11 +1805,6 @@ file = "mods/ogcore-neoforge-1.21.1-1.4.0.jar"
 hash = "8e2dbbec54aae29b5b9f9cc9a09e86a3fbf79c90f9dd8302694b119cc51aa852"
 
 [[files]]
-file = "mods/open-parties-and-claims.pw.toml"
-hash = "c6c6c5190ef3caf2cbc80934a2ad58d7e30294d07ce0b23aa9855d716ab59c57"
-metafile = true
-
-[[files]]
 file = "mods/particle-effects.pw.toml"
 hash = "f0f705a89c898c2ce838675a33997c6c61fd69c152437518161266bb01e4b2c5"
 metafile = true
@@ -2189,3 +2184,23 @@ hash = "007f9588bd29ac5e0228a1e78f939178c2cfda804c7cf2cd40f3ad3accf2ee42"
 file = "servers.dat"
 hash = "cae02a3aa0742826c8e95f5a6f5afa82c691a58554fd1bfbddae9e99ec5815c0"
 preserve = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "673de9cae75d2ad02796368939384de0d7238cf5c782975d71848a2187f753e7"
+metafile = true
+
+[[files]]
+file = "mods/vanishmod.pw.toml"
+hash = "110f42204112708bff686d3a8b796e967e6f2f54fcfe6db78fa32d43b72d060a"
+metafile = true
+
+[[files]]
+file = "mods/inv-view.pw.toml"
+hash = "c96b6222f8ca67d2340747e88f321fc8c1898feceb461ec57d204d5158ebfe36"
+metafile = true

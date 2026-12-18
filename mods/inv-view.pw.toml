@@ -1,0 +1,13 @@
+name = "Inv View"
+filename = "inv_view-4.2.2-neoforge+1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/RXM1nxge/versions/VWRS5T1A/inv_view-4.2.2-neoforge%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "db5c3fe4d8ce2c778b666a2b2e0f72063066050ed83860f831e6f5ceb103b704e7ec281255c194e4e7c54faf868097fb64c670fd2f67ef7bd214ea5981141fc8"
+
+[update]
+[update.modrinth]
+mod-id = "RXM1nxge"
+version = "VWRS5T1A"
