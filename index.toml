@@ -2202,5 +2202,10 @@ metafile = true
 
 [[files]]
 file = "mods/inv-view.pw.toml"
-hash = "c96b6222f8ca67d2340747e88f321fc8c1898feceb461ec57d204d5158ebfe36"
+hash = "44077eb4d9a5b1a38a33537d1bc345dc21b7f59f8f7bcec272402d6f3ef04cfe"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
